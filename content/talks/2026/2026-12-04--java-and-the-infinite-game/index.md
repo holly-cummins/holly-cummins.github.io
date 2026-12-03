@@ -13,6 +13,19 @@ tweets:
 
 photos:
 
+code:
+  - title: Quarkus Whack-a-Mole, Mole Apocalypse, and MoleCam
+    url: https://github.com/holly-cummins/quarkus-moles
+  - title: Ladder Game
+    url: https://github.com/holly-cummins/ladder-tamboui-java
+  - title: Minecraft observability
+    url: https://github.com/quarkiverse/quarkus-observability-minecraft
+  - title: Max Andersen's TamboCam
+    url: https://github.com/maxandersen/tambocam
+
+resources:
+  - title: "Stress-testing native image and Quarkus Desktop ... by building silly games"
+    url: https://quarkus.io/blog/quarkus-native-and-desktop-experiments/
 ---
 
 
