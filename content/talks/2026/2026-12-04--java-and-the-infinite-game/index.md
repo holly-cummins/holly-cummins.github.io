@@ -8,7 +8,9 @@ location: London
 keynote: true
 
 
-
+slides:
+  url: https://speakerdeck.com/hollycummins/java-and-the-infinite-game
+  
 tweets:
 
 photos:
