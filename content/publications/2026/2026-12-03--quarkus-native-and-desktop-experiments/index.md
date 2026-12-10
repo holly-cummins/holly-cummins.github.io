@@ -4,7 +4,7 @@ url: https://quarkus.io/blog/quarkus-native-and-desktop-experiments/
 imageUrl: https://quarkus.io/assets/images/quarkus_card.png
 cover: quarkus_card.png
 author: holly cummins
-category: untagged
+category: quarkus
 type: blog
 ---
 
