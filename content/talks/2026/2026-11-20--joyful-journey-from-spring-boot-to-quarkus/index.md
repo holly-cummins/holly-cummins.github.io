@@ -8,6 +8,8 @@ location: Thessaloniki
 
 slides:
   url: https://speakerdeck.com/hollycummins/joyful-journey-spring-boot
+video:
+  url: https://www.youtube.com/watch?v=NQdM_nkoRXg
 
 code:
 
