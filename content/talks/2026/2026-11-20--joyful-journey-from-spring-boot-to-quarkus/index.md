@@ -25,6 +25,14 @@ code:
 tweets:
 
 photos:
+  - credit: "@dimitrisDoutsiopoulos, Devoxx photographer"
+    images:
+      - https://www.flickr.com/photos/bejug/55671611521/in/album-72177720337008015
+      - https://www.flickr.com/photos/bejug/55671718773/in/album-72177720337008015
+      - https://www.flickr.com/photos/bejug/55670612482/in/album-72177720337008015
+      - https://www.flickr.com/photos/bejug/55670612437/in/album-72177720337008015
+      - https://www.flickr.com/photos/bejug/55671781104/in/album-72177720337008015
+      - https://www.flickr.com/photos/bejug/55671718538/in/album-72177720337008015
 
 ---
 
