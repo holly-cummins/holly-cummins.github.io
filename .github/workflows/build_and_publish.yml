@@ -8,16 +8,12 @@ on:
     types: [ opened, synchronize, reopened ]
   workflow_dispatch:
 
-defaults:
-  run:
-    working-directory: platform
-
 jobs:
   unit-test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - run: npm ci --legacy-peer-deps
@@ -27,8 +23,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - run: npm ci --legacy-peer-deps
@@ -54,7 +50,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: site
-          path: ./platform/public
+          path: ./public
           retention-days: 3
   deploy:
     # Only try and deploy on merged code
@@ -74,7 +70,7 @@ jobs:
           name: site
           path: site
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - name: Deploy to GitHub Pages
