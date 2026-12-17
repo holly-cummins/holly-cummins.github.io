@@ -29,26 +29,14 @@ export default function IndexPage({ data }) {
   };
 
   const {
-    entries: { edges: entries = [] },
-    heroes: { edges: heroFiles = [] }
+    entries: { edges: entries = [] }
   } = data;
-
-  let isContentOutsideMainSourceStructure = false;
-  if (heroFiles?.length > 0) {
-    const heroPath = heroFiles[0].node.dir;
-    // Crude hack to work out if the content directory is above the main src structure
-    isContentOutsideMainSourceStructure =
-      heroPath && !heroPath.includes("gatsby-platform/content");
-  }
 
   const filteredEntries = filterOutDrafts(entries);
 
   return (
     <React.Fragment>
-      <Hero
-        scrollToContent={scrollToContent}
-        isContentOutsideMainSourceStructure={isContentOutsideMainSourceStructure}
-      />
+      <Hero scrollToContent={scrollToContent} />
 
       <hr ref={separator} />
 
@@ -101,13 +89,6 @@ query IndexQuery {
           url
           type
         }
-      }
-    }
-  }
-  heroes: allFile(filter: {absolutePath: {regex: "/hero-background/"}}) {
-    edges {
-      node {
-        dir
       }
     }
   }

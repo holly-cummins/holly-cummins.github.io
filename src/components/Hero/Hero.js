@@ -7,21 +7,10 @@ import { StaticImage } from "gatsby-plugin-image";
 import { useTheme } from "../../layouts/theme";
 
 const Hero = props => {
-  const { scrollToContent, isContentOutsideMainSourceStructure } = props;
+  const { scrollToContent } = props;
   const theme = useTheme();
 
-  // We can't use a property for the source of the static image, but we can dynamically choose what code gets invoked
-
-  const heroImage = isContentOutsideMainSourceStructure ? (
-    <StaticImage
-      className="heroImage"
-      src="../../../../content/images/jpg/hero-background.jpg"
-      loading="eager"
-      objectFit="contain"
-      // should work, does not layout="fullWidth"
-      alt="a hero image"
-    />
-  ) : (
+  const heroImage = (
     <StaticImage
       src="../../../content/images/jpg/hero-background.jpg"
       loading="eager"

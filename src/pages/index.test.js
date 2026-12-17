@@ -11,8 +11,7 @@ import { setToProd, restoreOldEnvironment } from "../utils/filters.test";
 describe("IndexPage", () => {
   describe("with no posts or publications", () => {
     const data = {
-      entries: { edges: [] },
-      heroes: { edges: [] }
+      entries: { edges: [] }
     };
     beforeEach(async () => {
       render(<IndexPage data={data} />, themeObjectFromYaml);
@@ -74,8 +73,7 @@ describe("IndexPage", () => {
       }
     };
     const data = {
-      entries: { edges: [post1, post2, draft] },
-      heroes: { edges: [] }
+      entries: { edges: [post1, post2, draft] }
     };
 
     beforeEach(async () => {
@@ -160,8 +158,7 @@ describe("IndexPage", () => {
       }
     };
     const data = {
-      entries: { edges: [pub1, pub2] },
-      heroes: { edges: [] }
+      entries: { edges: [pub1, pub2] }
     };
 
     beforeEach(async () => {
