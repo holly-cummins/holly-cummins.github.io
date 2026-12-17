@@ -1,14 +1,5 @@
 html {
   font-family: 'Open Sans', 'sans-serif'
-
-}
-
-table {
-  height: auto !important;
-}
-
-tbody, thead {
-  height: auto !important;
 }
 
 table {
@@ -22,20 +13,20 @@ th, td {
   text-align: left;
 }
 
-th {
-}
-
-tr, th, td {
-  height: auto !important;
-  min-height: 0 !important;
-}
-
-td {
-  padding: 8px 16px !important;
-}
-
-td img {
-  display: block;
+/*
+ * gatsby-remark-images rewrites every <img> in a post (even raw HTML ones inside
+ * table cells) into a responsive wrapper: span.gatsby-resp-image-wrapper (max-width
+ * 800px) > a.gatsby-resp-image-link (margin 2.5em, border, from Bodytext) > img.
+ * Size and de-fatten the wrapper, not the img, or the rows balloon.
+ */
+td .gatsby-resp-image-wrapper {
+  max-width: 80px !important;
   margin: 0 !important;
+}
+
+td a.gatsby-resp-image-link {
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
 }
 

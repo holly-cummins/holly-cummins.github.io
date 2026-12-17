@@ -66,9 +66,9 @@ button on a web page, failing to achieve anything and slowly losing my mind.
 
 | Work environment | 🛜 Network availability | Worker status                                                        |
 |------------------|-------------------------|----------------------------------------------------------------------|
-| Office           | Stable                  | <img src="fatmouse.png" style="max-width:80px; max-height:80px;">    |
-| Airplane         | None                    | <img src="normalmouse.png" style="max-width:80px; max-height:80px;"> |
-| Train            | Intermittent            | <img src="madmouse.png" style="max-width:80px; max-height:80px;">    |
+| Office           | Stable                  | ![a hand-drawn spherical mouse](fatmouse.png) |
+| Airplane         | None                    | ![a hand-drawn normal mouse](normalmouse.png) |
+| Train            | Intermittent            | ![a hand-drawn crazed mouse](madmouse.png) |
 
 So – "variable ratio reinforcement". It drives unwise behaviour on slot machines, it drives unwise behaviour on infinite
 scrolls, it
