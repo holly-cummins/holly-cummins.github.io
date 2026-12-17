@@ -1,3 +1,41 @@
 html {
   font-family: 'Open Sans', 'sans-serif'
+
 }
+
+table {
+  height: auto !important;
+}
+
+tbody, thead {
+  height: auto !important;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px 16px;
+  vertical-align: middle;
+  text-align: left;
+}
+
+th {
+}
+
+tr, th, td {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+td {
+  padding: 8px 16px !important;
+}
+
+td img {
+  display: block;
+  margin: 0 !important;
+}
+
